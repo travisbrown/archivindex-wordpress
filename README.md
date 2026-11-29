@@ -47,7 +47,7 @@ with its `wreq` feature:
 cargo build --release -p archivindex-wordpress-scraper-cli --features wreq
 ```
 
-This feature requires Rust 1.98 or later, a C and C++ compiler, CMake, and libclang. It builds
+This feature requires Rust 1.100 or later, a C and C++ compiler, CMake, and libclang. It builds
 BoringSSL from source and uses the observer-enabled wreq fork pinned in `Cargo.lock`. The workspace
 also pins `wreq-util`, `btls`, `btls-sys`, `tokio-btls`, `http2`, and `netty` to compatible source
 revisions for the HTTP client.
@@ -107,7 +107,7 @@ contain credentials, so supply it again when resuming or set it in the configura
 
 ## Development
 
-The workspace requires Rust 1.98 or later; the optional `wreq` feature also requires the native
+The workspace requires Rust 1.100 or later; the optional `wreq` feature also requires the native
 build tools listed above. Install the workspace policy checker with:
 
 ```console

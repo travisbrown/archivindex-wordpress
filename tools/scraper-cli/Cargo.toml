@@ -19,7 +19,7 @@ doc = false
 [features]
 # Compile SQLite from source rather than linking the system library.
 bundled = ["archivindex-archiver/bundled"]
-# Browser-derived TLS emulation. Requires Rust 1.98 and builds BoringSSL from source.
+# Browser-derived TLS emulation. Requires Rust 1.100 and builds BoringSSL from source.
 wreq = ["dep:archivindex-http-client", "archivindex-http-client/wreq", "dep:tokio", "dep:wreq"]
 
 [dependencies]

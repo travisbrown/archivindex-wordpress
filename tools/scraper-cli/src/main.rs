@@ -1316,7 +1316,7 @@ enum Error {
     Config(#[from] archivindex_archiver::ConfigError),
     #[cfg(feature = "wreq")]
     #[error("cannot configure wreq backend")]
-    Proxy(#[from] archivindex_http_client::InvalidProxy),
+    Proxy(#[from] archivindex_http_client::ProxyError),
     #[cfg(feature = "wreq")]
     #[error(transparent)]
     Profile(#[from] archivindex_http_client::wreq::UnknownProfile),
